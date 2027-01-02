@@ -3,48 +3,6 @@
 <channel id="alpha.cy">
   <display-name>Alpha Cyprus</display-name>
 </channel>
-<programme channel="alpha.cy" start="20270101060000 +0300" stop="20270101064500 +0300">
-  <title>ΝΑ Μ' ΑΓΑΠΑΣ</title>
-</programme>
-<programme channel="alpha.cy" start="20270101064500 +0300" stop="20270101080000 +0300">
-  <title>24 ΩΡΕΣ</title>
-</programme>
-<programme channel="alpha.cy" start="20270101080000 +0300" stop="20270101092000 +0300">
-  <title>ΤΕΤ-Α-ΤΕΤ ΣΤΟΝ ALPHA</title>
-</programme>
-<programme channel="alpha.cy" start="20270101092000 +0300" stop="20270101094000 +0300">
-  <title>NO LEFTOVERS</title>
-</programme>
-<programme channel="alpha.cy" start="20270101094000 +0300" stop="20270101124500 +0300">
-  <title>ΧΑΜΟΓΕΛΑ ΚΑΙ ΠΑΛΙ</title>
-</programme>
-<programme channel="alpha.cy" start="20270101124500 +0300" stop="20270101141500 +0300">
-  <title>ΜΗΝ ΑΡΧΙΖΕΙΣ ΤΗ ΜΟΥΡΜΟΥΡΑ</title>
-</programme>
-<programme channel="alpha.cy" start="20270101141500 +0300" stop="20270101151500 +0300">
-  <title>ΟΙΚΟΓΕΝΕΙΑΚΕΣ ΙΣΤΟΡΙΕΣ</title>
-</programme>
-<programme channel="alpha.cy" start="20270101151500 +0300" stop="20270101170000 +0300">
-  <title>ΤΟ ΣΟΪ ΣΟΥ</title>
-</programme>
-<programme channel="alpha.cy" start="20270101170000 +0300" stop="20270101180500 +0300">
-  <title>THE CHASE GREECE</title>
-</programme>
-<programme channel="alpha.cy" start="20270101180500 +0300" stop="20270101181500 +0300">
-  <title>ALPHA NEWS</title>
-</programme>
-<programme channel="alpha.cy" start="20270101181500 +0300" stop="20270101210000 +0300">
-  <title>HOME ALONE 2</title>
-</programme>
-<programme channel="alpha.cy" start="20270101210000 +0300" stop="20270102013000 +0300">
-  <title>ΠΡΩΤΟΧΡΟΝΙΑ ΣΤΟΝ ALPHA ΚΥΠΡΟΥ</title>
-</programme>
-<programme channel="alpha.cy" start="20270102013000 +0300" stop="20270102044500 +0300">
-  <title>MADWALK 2026</title>
-</programme>
-<programme channel="alpha.cy" start="20270102044500 +0300" stop="20270102054500 +0300">
-  <title>ΤΕΤ-Α-ΤΕΤ ΣΤΟΝ ALPHA</title>
-</programme>
 <programme channel="alpha.cy" start="20270102060000 +0300" stop="20270102064500 +0300">
   <title>ΝΑ Μ' ΑΓΑΠΑΣ</title>
 </programme>
@@ -52,39 +10,99 @@
   <title>24 ΩΡΕΣ</title>
 </programme>
 <programme channel="alpha.cy" start="20270102080000 +0300" stop="20270102092000 +0300">
-  <title>ΤΕΤ-Α-ΤΕΤ ΣΤΟΝ ALPHA</title>
-</programme>
-<programme channel="alpha.cy" start="20270102092000 +0300" stop="20270102094000 +0300">
-  <title>NO LEFTOVERS</title>
-</programme>
-<programme channel="alpha.cy" start="20270102094000 +0300" stop="20270102124500 +0300">
-  <title>ΧΑΜΟΓΕΛΑ ΚΑΙ ΠΑΛΙ</title>
-</programme>
-<programme channel="alpha.cy" start="20270102124500 +0300" stop="20270102141500 +0300">
-  <title>ΜΗΝ ΑΡΧΙΖΕΙΣ ΤΗ ΜΟΥΡΜΟΥΡΑ</title>
-</programme>
-<programme channel="alpha.cy" start="20270102141500 +0300" stop="20270102151500 +0300">
-  <title>ΟΙΚΟΓΕΝΕΙΑΚΕΣ ΙΣΤΟΡΙΕΣ</title>
-</programme>
-<programme channel="alpha.cy" start="20270102151500 +0300" stop="20270102170000 +0300">
-  <title>ΤΟ ΣΟΪ ΣΟΥ</title>
-</programme>
-<programme channel="alpha.cy" start="20270102170000 +0300" stop="20270102180500 +0300">
   <title>THE CHASE GREECE</title>
 </programme>
-<programme channel="alpha.cy" start="20270102180500 +0300" stop="20270102181500 +0300">
-  <title>ALPHA NEWS</title>
+<programme channel="alpha.cy" start="20270102092000 +0300" stop="20270102100000 +0300">
+  <title>NO LEFTOVERS</title>
 </programme>
-<programme channel="alpha.cy" start="20270102181500 +0300" stop="20270102210000 +0300">
-  <title>HOME ALONE 2</title>
+<programme channel="alpha.cy" start="20270102100000 +0300" stop="20270102110000 +0300">
+  <title>ΤΕΤ-Α-ΤΕΤ ΣΤΟΝ ALPHA</title>
 </programme>
-<programme channel="alpha.cy" start="20270102210000 +0300" stop="20270103013000 +0300">
+<programme channel="alpha.cy" start="20270102110000 +0300" stop="20270102120000 +0300">
+  <title>ΟΙΚΟΓΕΝΕΙΑΚΕΣ ΙΣΤΟΡΙΕΣ</title>
+</programme>
+<programme channel="alpha.cy" start="20270102120000 +0300" stop="20270102131500 +0300">
+  <title>ΤΟ ΣΟΪ ΣΟΥ</title>
+</programme>
+<programme channel="alpha.cy" start="20270102131500 +0300" stop="20270102141000 +0300">
+  <title>ΜΗΝ ΑΡΧΙΖΕΙΣ ΤΗ ΜΟΥΡΜΟΥΡΑ</title>
+</programme>
+<programme channel="alpha.cy" start="20270102141000 +0300" stop="20270102181000 +0300">
   <title>ΠΡΩΤΟΧΡΟΝΙΑ ΣΤΟΝ ALPHA ΚΥΠΡΟΥ</title>
 </programme>
-<programme channel="alpha.cy" start="20270103013000 +0300" stop="20270103044500 +0300">
-  <title>MADWALK 2026</title>
+<programme channel="alpha.cy" start="20270102181000 +0300" stop="20270102181500 +0300">
+  <title>ALPHA NEWS</title>
 </programme>
-<programme channel="alpha.cy" start="20270103044500 +0300" stop="20270103054500 +0300">
+<programme channel="alpha.cy" start="20270102181500 +0300" stop="20270102200000 +0300">
+  <title>HOME ALONE 3</title>
+</programme>
+<programme channel="alpha.cy" start="20270102200000 +0300" stop="20270102210000 +0300">
+  <title>ALPHA NEWS</title>
+</programme>
+<programme channel="alpha.cy" start="20270102210000 +0300" stop="20270103011500 +0300">
+  <title>ΑΝΤΩΝΗΣ ΡΕΜΟΣ 30 ΧΡΟΝΙΑ</title>
+</programme>
+<programme channel="alpha.cy" start="20270103011500 +0300" stop="20270103024500 +0300">
   <title>ΤΕΤ-Α-ΤΕΤ ΣΤΟΝ ALPHA</title>
+</programme>
+<programme channel="alpha.cy" start="20270103024500 +0300" stop="20270103034500 +0300">
+  <title>ΔΙΑΦΑΝΗ ΑΓΑΠΗ</title>
+</programme>
+<programme channel="alpha.cy" start="20270103034500 +0300" stop="20270103050000 +0300">
+  <title>ΝΑ ΜΕ ΠΡΟΣΕΧΕΙΣ</title>
+</programme>
+<programme channel="alpha.cy" start="20270102050000 +0300" stop="20270102060000 +0300">
+  <title>ΟΙΚΟΓΕΝΕΙΑΚΕΣ ΙΣΤΟΡΙΕΣ</title>
+</programme>
+<programme channel="alpha.cy" start="20270103060000 +0300" stop="20270103064500 +0300">
+  <title>ΝΑ Μ' ΑΓΑΠΑΣ</title>
+</programme>
+<programme channel="alpha.cy" start="20270103064500 +0300" stop="20270103080000 +0300">
+  <title>24 ΩΡΕΣ</title>
+</programme>
+<programme channel="alpha.cy" start="20270103080000 +0300" stop="20270103092000 +0300">
+  <title>THE CHASE GREECE</title>
+</programme>
+<programme channel="alpha.cy" start="20270103092000 +0300" stop="20270103100000 +0300">
+  <title>NO LEFTOVERS</title>
+</programme>
+<programme channel="alpha.cy" start="20270103100000 +0300" stop="20270103110000 +0300">
+  <title>ΤΕΤ-Α-ΤΕΤ ΣΤΟΝ ALPHA</title>
+</programme>
+<programme channel="alpha.cy" start="20270103110000 +0300" stop="20270103120000 +0300">
+  <title>ΟΙΚΟΓΕΝΕΙΑΚΕΣ ΙΣΤΟΡΙΕΣ</title>
+</programme>
+<programme channel="alpha.cy" start="20270103120000 +0300" stop="20270103131500 +0300">
+  <title>ΤΟ ΣΟΪ ΣΟΥ</title>
+</programme>
+<programme channel="alpha.cy" start="20270103131500 +0300" stop="20270103141000 +0300">
+  <title>ΜΗΝ ΑΡΧΙΖΕΙΣ ΤΗ ΜΟΥΡΜΟΥΡΑ</title>
+</programme>
+<programme channel="alpha.cy" start="20270103141000 +0300" stop="20270103181000 +0300">
+  <title>ΠΡΩΤΟΧΡΟΝΙΑ ΣΤΟΝ ALPHA ΚΥΠΡΟΥ</title>
+</programme>
+<programme channel="alpha.cy" start="20270103181000 +0300" stop="20270103181500 +0300">
+  <title>ALPHA NEWS</title>
+</programme>
+<programme channel="alpha.cy" start="20270103181500 +0300" stop="20270103200000 +0300">
+  <title>HOME ALONE 3</title>
+</programme>
+<programme channel="alpha.cy" start="20270103200000 +0300" stop="20270103210000 +0300">
+  <title>ALPHA NEWS</title>
+</programme>
+<programme channel="alpha.cy" start="20270103210000 +0300" stop="20270104011500 +0300">
+  <title>ΑΝΤΩΝΗΣ ΡΕΜΟΣ 30 ΧΡΟΝΙΑ</title>
+</programme>
+<programme channel="alpha.cy" start="20270104011500 +0300" stop="20270104024500 +0300">
+  <title>ΤΕΤ-Α-ΤΕΤ ΣΤΟΝ ALPHA</title>
+</programme>
+<programme channel="alpha.cy" start="20270104024500 +0300" stop="20270104034500 +0300">
+  <title>ΔΙΑΦΑΝΗ ΑΓΑΠΗ</title>
+</programme>
+<programme channel="alpha.cy" start="20270104034500 +0300" stop="20270104050000 +0300">
+  <title>ΝΑ ΜΕ ΠΡΟΣΕΧΕΙΣ</title>
+</programme>
+<programme channel="alpha.cy" start="20270103050000 +0300" stop="20270103060000 +0300">
+  <title>ΟΙΚΟΓΕΝΕΙΑΚΕΣ ΙΣΤΟΡΙΕΣ</title>
 </programme>
 </tv>
